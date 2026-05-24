@@ -1,6 +1,6 @@
 # REST API (OpenAPI / Swagger)
 
-[Файл](wiki/openapi.yaml)
+[Файл](https://github.com/bbislv/ApiDZ/blob/master/wiki/openapi.yaml)
 ---
 
 ## Обзор эндпоинтов
